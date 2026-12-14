@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+Pictures/
+*.mp4
+*.lnk
+desktop.ini
+charts/
